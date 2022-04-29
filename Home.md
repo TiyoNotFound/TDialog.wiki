@@ -1,4 +1,4 @@
 Welcome to TDialogs wiki page
 
 # Functions
-• [TDialog_MsgBox] (www.github.com/TiyoNotFound/wiki)
+• [TDialog_MsgBox] (https://github.com/TiyoNotFound/TDialog)
